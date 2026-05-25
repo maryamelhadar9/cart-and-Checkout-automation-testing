@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="OpenCart Automation Suite">
+
+    <listeners>
+        <listener class-name="utils.ExtentReportListener" />
+    </listeners>
+
+    <test name="Cart and Payment Validation Tests">
+        <classes>
+            <class name="Tests.AdditemToCart.AddSingleProductTest"/>
+            <class name="Tests.AdditemToCart.selectingReqOptionTest"/>
+            <class name="Tests.AdditemToCart.OutOfStockTest"/>
+            <class name="Tests.AdditemToCart.RemoveProductTest"/>
+            <class name="Tests.CreateOrderWithSuccessPayment.OrderPlacementTest"/>
+            <class name="Tests.CreateOrderWithSuccessPayment.SystemBlocksUnavailableQuantity"/>
+            <class name="Tests.CreateOrderWithSuccessPayment.TermsAndConditionsValidationTest"/>
+        </classes>
+    </test>
+
+</suite>
